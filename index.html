@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brew &amp; Bean — кофейня с доставкой</title>
+  <meta name="description" content="Кофейня Brew & Bean: свежеобжаренный кофе, десерты и завтраки. Заказ онлайн с доставкой или самовывозом.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">☕ Brew<span>&amp;</span>Bean</a>
+      <nav class="nav">
+        <a href="#menu">Меню</a>
+        <a href="#about">О нас</a>
+        <a href="#delivery">Доставка</a>
+      </nav>
+      <button class="cart-btn" id="cartBtn" aria-label="Корзина">🛒 <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <span class="badge">Обжариваем сами каждую неделю</span>
+        <h1>Кофе, ради которого <em>стоит проснуться</em></h1>
+        <p>Спешелти-зерно из Эфиопии, Колумбии и Бразилии. Авторские напитки, домашние десерты и доставка за 30 минут.</p>
+        <div class="hero__actions">
+          <a href="#menu" class="btn">Заказать онлайн</a>
+          <a href="#about" class="btn btn--outline">Наша история</a>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <div class="cup"><div class="steam"><span></span><span></span><span></span></div><div class="cup__body"></div><div class="cup__handle"></div><div class="cup__plate"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="menu">
+    <div class="container">
+      <h2 class="title">Наше меню</h2>
+      <div class="toolbar">
+        <div class="filters" id="filters">
+          <button class="active" data-cat="all">Всё</button>
+          <button data-cat="coffee">Кофе</button>
+          <button data-cat="tea">Чай</button>
+          <button data-cat="dessert">Десерты</button>
+          <button data-cat="breakfast">Завтраки</button>
+        </div>
+        <input type="search" id="search" placeholder="Поиск по меню…">
+      </div>
+      <div class="products" id="products"></div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="about">
+    <div class="container features">
+      <div class="feature"><span>🌱</span><h3>Свежая обжарка</h3><p>Зерно не старше 14 дней: вкус раскрывается полностью.</p></div>
+      <div class="feature"><span>🥐</span><h3>Своя пекарня</h3><p>Круассаны и десерты печём каждое утро.</p></div>
+      <div class="feature"><span>🚀</span><h3>Доставка 30 мин</h3><p>Привезём горячим в термосумке по центру города.</p></div>
+      <div class="feature"><span>💳</span><h3>Кешбэк 10%</h3><p>Бонусы с каждого заказа на следующие покупки.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="delivery">
+    <div class="container delivery">
+      <div>
+        <h2 class="title title--left">Доставка и самовывоз</h2>
+        <p>Бесплатная доставка от 1 000 ₽. Самовывоз со скидкой 5% — заказ будет готов через 10 минут.</p>
+        <p><b>Адрес:</b> Санкт-Петербург, Невский пр., 28<br><b>Часы работы:</b> 08:00–23:00</p>
+      </div>
+      <div class="map">📍 Невский пр., 28</div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">© 2026 Brew &amp; Bean. Демо-проект для портфолио.</div>
+  </footer>
+
+  <aside class="cart" id="cart">
+    <div class="cart__head"><h3>Ваш заказ</h3><button id="cartClose" aria-label="Закрыть">✕</button></div>
+    <div class="cart__items" id="cartItems"></div>
+    <div class="cart__foot">
+      <div class="cart__row"><span>Доставка</span><span id="cartDelivery">0 ₽</span></div>
+      <div class="cart__row cart__total"><span>Итого</span><span id="cartTotal">0 ₽</span></div>
+      <button class="btn btn--full" id="checkout">Оформить заказ</button>
+    </div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
